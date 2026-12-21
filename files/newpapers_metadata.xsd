@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" 
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcmitype="http://purl.org/dc/dcmitype/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+    xmlns:provone="http://purl.dataone.org/provone/2015/01/15/ontology#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    targetNamespace="http://purl.org/vo/elements"
+    xmlns="http://purl.org/vo/elements"
+    elementFormDefault="qualified"> 
+    
+    <xs:import namespace="http://purl.org/dc/terms/"
+        schemaLocation="https://www.dublincore.org/schemas/xmls/qdc/2008/02/11/dcterms.xsd"/>
+    
+    
+    <xs:element name="newpaper">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="dcterms:identifier" minOccurs="1" maxOccurs="1" type="xs:string"/>
+                <xs:element name="dcterms:title" minOccurs="1" maxOccurs="1" type="xs:string"/>
+                <xs:element name="dcterms:description" minOccurs="1" maxOccurs="1" type="xs:string"/>
+                <xs:element name="dcterms:subject" minOccurs="1" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:attribute name="key_terms">
+                            <xs:simpleType>
+                                <xs:restriction base="xs:string">
+                                    <xs:enumeration value="Athletics"/>
+                                    <xs:enumeration value="Controversy"/>
+                                    <xs:enumeration value="Crime"/>
+                                    <xs:enumeration value="Student Organizations"/>
+                                    <xs:enumeration value="Alumni"/>
+                                    <xs:enumeration value="Health"/>
+                                    <xs:enumeration value="Politics"/>
+                                    <xs:enumeration value="Military"/>
+                                    <xs:enumeration value="Protests"/>
+                                    <xs:enumeration value="Pan-Africanism"/>
+                                    <xs:enumeration value="Social Life"/>
+                                    <xs:enumeration value="College Student"/>
+                                    <xs:enumeration value="Periodicals"/>
+                                    <xs:enumeration value="Civil Rights"/>
+                                    <xs:enumeration value="Curriculum"/>
+                                    <xs:enumeration value="Greek Life"/>
+                                    <xs:enumeration value="Environmentalism"/>
+                                    <xs:enumeration value="Guest Speaker"/>
+                                    <xs:enumeration value="Ecology"/>
+                                    <xs:enumeration value="Welfare"/>
+                                    <xs:enumeration value="Anti-War Movement"/>
+                                    <xs:enumeration value="Pollution"/>
+                                    <xs:enumeration value="Poetry"/>
+                                    <xs:enumeration value="Labour Relations"/>
+                                    <xs:enumeration value="Press"/>
+                                    <xs:enumeration value="Freedom of Speach"/>
+                                </xs:restriction>
+                            </xs:simpleType>
+                        </xs:attribute>
+                    </xs:complexType>
+                <xs:element name="dcterms:creator" minOccurs="1" maxOccurs="1" type="xs:string"/>
+                <xs:element name="dcterms:format" minOccurs="1" maxOccurs="1" type="xs:string"/>
+                <xs:element name="dcterms:publisher" minOccurs="1" maxOccurs="1" type="xs:string"/>
+                <xs:element name="dcterms:language" minOccurs="1" maxOccurs="unbounded" type="xs:string"/>
+                <xs:element name="dcterms:date" minOccurs="1" maxOccurs="1" type="xs:string"/>
+                <xs:element name="dcterms:contributor" minOccurs="1" maxOccurs="unbounded" type="xs:string"/>
+                <xs:element name="dcterms:coverage" minOccurs="1" maxOccurs="unbounded" type="xs:string"/>
+                <xs:element name="repository" minOccurs="1" maxOccurs="unbounded" type="xs:string"/>
+                <xs:element name="dcterms:source" minOccurs="1" maxOccurs="unbounded" type="xs:string"/>
+                <xs:element name="parent_institution" minOccurs="1" maxOccurs="unbounded" type="xs:string"/>
+                <xs:element ref="dcterms:rights" minOccurs="1" maxOccurs="1"/>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
+

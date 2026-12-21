@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CSS Clean Sheet : needs to be linked to BEFORE any other css files -->
+  <link rel="stylesheet" href="cleansheet.css">
+  <!-- Latest compiled and minified CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+  <!-- jQuery library -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <!-- Popper JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+  <!-- Latest compiled JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+  <!-- External CSS : link toafter Links to Bootstrap Libraries -->
+  <link rel="stylesheet" href="tp_styles.css">
+  <style media="screen">
+
+  </style>
+  <title>Home</title>
+</head>
+<body>
+  <div class="container-fluid">
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+      <!-- Brand -->
+      <a class="navbar-brand" href="#">
+        <img src="images/Book_1_sm.png" alt="Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <!-- Links -->
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">
+              Metadata Schema Information
+            </a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="TP_ITO.html">Element Specification</a>
+              <a class="dropdown-item" href="TP_OSR.html">XSD & XML Files</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+
+
+    <div class="row" >
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>Vocabulary Creation & Metadata Element Specification</h2>
+        <p>Metadata elements are a crucial aspect of increasing access to a selected material. It acts as a bridge between the archival materials and the users. Metadata helps researchers and information professionals alike to find and identify an item within a larger collection. To allow for ease of access across a collection, metadata elements are standardized to ensure the datapoints can be used as linked data. This page will list the different elements used for this database and list their specific aspects.</p>
+        <p></p>
+      </div>
+    </div>
+    <div class="row" style="background-color: rgb(199, 199, 199); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Identifier
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/identifier</p>
+        <p><strong>Label</strong> - dc:identifier</p>
+        <p><strong>Definition</strong> - A singular reference to the item to help identify what the item is in relation to the original repository and or identification system.</p>
+        <p><strong>Data Values</strong> - For this database, the standard is a singular link to the original repository.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - Possible sub-elements include other identifiers, such as ISSN, ISBN, or DOI.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(230, 230, 230); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Title
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/title</p>
+        <p><strong>Label</strong> - dc:title</p>
+        <p><strong>Definition</strong> - A name for the specific item with identifying information to differentiate it from other similar items. For this database, most items will share the name given to the items by the original repositories. </p>
+        <p><strong>Data Values</strong> - The standard is free text following given names.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(199, 199, 199); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Description
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/description</p>
+        <p><strong>Label</strong> - dc:description</p>
+        <p><strong>Definition</strong> - An abstract that gives general information about the item relating to the appearance as well as additional information about the item's creation and context.</p>
+        <p><strong>Data Values</strong> - The standard format is free text.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(230, 230, 230); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Subject
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/subject</p>
+        <p><strong>Label</strong> - dc:subject</p>
+        <p><strong>Definition</strong> - Related key-words to the topic of the item and any mentioned topic within the item’s texts.</p>
+        <p><strong>Data Values</strong> - The standards for this element are controlled vocabularies, following the Library of Congress Subject Headings.</p>
+        <p><strong>Cardinality</strong> - This element is not mandatory and can be repeated to allow for multiple entries.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(199, 199, 199); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Creator
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/creator</p>
+        <p><strong>Label</strong> - dc:creator</p>
+        <p><strong>Definition</strong> - The entity responsible for the item's creation, representing either a single individual, or an organization. If the data represents a single organization, only the organization will be listed.</p>
+        <p><strong>Data Values</strong> - The name of the person, organization, or service.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements. Data representing individuals as a part of the organization shall be listed in dc:contributor.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(230, 230, 230); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Asset Type
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/format</p>
+        <p><strong>Label</strong> - dc:format</p>
+        <p><strong>Definition</strong> - A brief description of what format the item is, or the physical description of the items if it does not match established format types.</p>
+        <p><strong>Data Values</strong> - Controlled vocabulary following the Library of Congress Genre/Form terms, or free-text if no term fits.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - Potential sub-elements can describe the physical dimensions of the item, but that is not required.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(199, 199, 199); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Publisher
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/publisher</p>
+        <p><strong>Label</strong> - dc:publisher</p>
+        <p><strong>Definition</strong> - The entity that published the work, manufactured copies, and/or handled distribution.</p>
+        <p><strong>Data Values</strong> - The name of the organization or service.</p>
+        <p><strong>Cardinality</strong> - This element is not mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(230, 230, 230); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Language
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/language</p>
+        <p><strong>Label</strong> - dc:language</p>
+        <p><strong>Definition</strong> - The language of the resource and any text within the item.</p>
+        <p><strong>Data Values</strong> - For this database the element will be represented by the literal value for the language.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and can be repeated if multiple apply.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(199, 199, 199); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Date
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/date</p>
+        <p><strong>Label</strong> - dc:date</p>
+        <p><strong>Definition</strong> - The point when the item was originally published and released.</p>
+        <p><strong>Data Values</strong> - Best practice is to write this element in accordance with ISO 8601-1, writing the date as YYYY-MM-DD. If only the month is known, write as YYYY-MM. If only the year is known, write as YYYY.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(230, 230, 230); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Contributor
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/contributor</p>
+        <p><strong>Label</strong> - dc:contributor</p>
+        <p><strong>Definition</strong> - The entities or individuals responsible for making the item. If there are multiple, list in order of seniority. If there are more than three, list only the first three senior contributors.</p>
+        <p><strong>Data Values</strong> - The full name as is provided by the original repository, or as it is written on the item.</p>
+        <p><strong>Cardinality</strong> - This element is not mandatory and can be repeated to allow for multiple entries.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(199, 199, 199); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Coverage
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/coverage</p>
+        <p><strong>Label</strong> - dc:coverage</p>
+        <p><strong>Definition</strong> - The place or location the item was originally meant to serve.</p>
+        <p><strong>Data Values</strong> - This database will only note singular geographic areas, typically a town or city with additional geographic specifics. For example, if the item is from the United States, list the city and the state that city is in.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(230, 230, 230); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Repository
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/repository</p>
+        <p><strong>Label</strong> - repository</p>
+        <p><strong>Definition</strong> - This element will list what repository the physical item is currently held at.</p>
+        <p><strong>Data Values</strong> - The name of the repository where the item is held, as the official name given by the repository itself.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(199, 199, 199); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Source
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/source</p>
+        <p><strong>Label</strong> - dc:source</p>
+        <p><strong>Definition</strong> - The address to where the item is typically held, following the related collection, box, and folder locations.</p>
+        <p><strong>Data Values</strong> - The element will be listed as a string leading to the item starting with the collection. Each additional layer will be separated by a comma.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <div class="row" style="background-color: rgb(230, 230, 230); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Parent Institution
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/parent_institution</p>
+        <p><strong>Label</strong> - parent_institution</p>
+        <p><strong>Definition</strong> - The corresponding institution where the item was originally released at. This database will focus on student created newspapers that were released at universities and colleges.</p>
+        <p><strong>Data Values</strong> - The name of the institution where the item was released and distributed. The name should be the current name as it is written by the institution. If the institution has since closed, list the last given name.</p>
+        <p><strong>Cardinality</strong> - This element is not mandatory and can be repeated.</p>
+        <p><strong>Additional Comments</strong> - Potential sub-elements can name the former name of the institution if it has since changed.</p>
+      </div>
+    </div>    
+
+    <div class="row" style="background-color: rgb(199, 199, 199); padding: 20px;">
+      <div class="col-md-8 col-lg-9 col-xl-10">
+        <h2>
+          Rights
+        </h2>
+        <p><strong>URI</strong> - http://purl.org/dc/elements/1.1/rights</p>
+        <p><strong>Label</strong> - dc:rights</p>
+        <p><strong>Definition</strong> - The rights statement for the item and/or the original repository where the item is held.</p>
+        <p><strong>Data Values</strong> - Free-text.</p>
+        <p><strong>Cardinality</strong> - This element is mandatory and non-repeating.</p>
+        <p><strong>Additional Comments</strong> - There are no other sub-elements.</p>
+      </div>
+    </div>
+
+    <footer>Created By Jack H. Gard</footer>
+    </body></html>
